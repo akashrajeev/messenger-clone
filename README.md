@@ -5,6 +5,18 @@ A faithful, readable source rebuild of abeto's WebGL 3D delivery game **Messenge
 same scenes, same dialogue, same UI, same assets, verified by screenshot comparison against
 the live original.
 
+## Live deployment
+
+**https://akashrajeev.github.io/messenger-clone/** — free GitHub Pages hosting.
+
+- Delivery: `.github/workflows/deploy.yml` builds `dist/` on every push to `main` and deploys
+  it with `actions/upload-pages-artifact` + `actions/deploy-pages` (Pages source = GitHub
+  Actions). Redeploy = push to `main`.
+- Subpath support: Vite `base: './'` plus `src/main.js` deriving `relativePath` from
+  `location.pathname`, so all asset/worker URLs resolve under `/<repo>/` (verified locally by
+  serving `dist/` under a fake subfolder and on the live URL). Worker script literals are
+  rewritten to `client$1.absolutePath`-prefixed URLs by `tools/split.mjs` phase 3.
+
 ## Run it
 
 ```bash
