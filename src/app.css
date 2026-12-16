@@ -1,0 +1,130 @@
+/* Global styles injected at runtime by the original webgl.js entry */
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+html,
+html body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #fff;
+  touch-action: none;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+html body .click {
+  cursor: pointer;
+}
+html body #app {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+body .tp-dfwv {
+  max-height: calc(100vh - 16px);
+}
+body .tp-dfwv::-webkit-scrollbar {
+  width: 5px;
+}
+body .tp-dfwv::-webkit-scrollbar-track {
+  background-color: #4c4f53;
+}
+body .tp-dfwv::-webkit-scrollbar-thumb {
+  background-color: #777c81;
+}
+html {
+  --default-font: sans-serif;
+}
+
+/* Loader (original scoped styles, applied globally by id) */
+#loader {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  pointer-events: none;
+}
+#loader .spinner {
+  opacity: 0;
+  will-change: opacity;
+}
+#loader svg {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  will-change: transform, opacity;
+}
+#loader svg path {
+  fill: none;
+  stroke: #222;
+  stroke-width: 2px;
+}
+#frame0 {
+  visibility: hidden;
+  animation: 1s messenger-loader-sequence infinite;
+  animation-delay: 0s;
+}
+#frame1 {
+  visibility: hidden;
+  animation: 1s messenger-loader-sequence infinite;
+  animation-delay: 0.125s;
+}
+#frame2 {
+  visibility: hidden;
+  animation: 1s messenger-loader-sequence infinite;
+  animation-delay: 0.25s;
+}
+#frame3 {
+  visibility: hidden;
+  animation: 1s messenger-loader-sequence infinite;
+  animation-delay: 0.375s;
+}
+#frame4 {
+  visibility: hidden;
+  animation: 1s messenger-loader-sequence infinite;
+  animation-delay: 0.5s;
+}
+#frame5 {
+  visibility: hidden;
+  animation: 1s messenger-loader-sequence infinite;
+  animation-delay: 0.625s;
+}
+#frame6 {
+  visibility: hidden;
+  animation: 1s messenger-loader-sequence infinite;
+  animation-delay: 0.75s;
+}
+#frame7 {
+  visibility: hidden;
+  animation: 1s messenger-loader-sequence infinite;
+  animation-delay: 0.875s;
+}
+@keyframes messenger-loader-sequence {
+  0% {
+    visibility: visible;
+  }
+  12.5% {
+    visibility: hidden;
+  }
+  to {
+    visibility: hidden;
+  }
+}

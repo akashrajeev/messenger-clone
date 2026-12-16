@@ -1,0 +1,12 @@
+enabled: noctrl
+listeners: EXC TypeError: Cannot read properties of undefined (reading 'sceneComposers')
+    at <anonymous>:1:301
+    at <anonymous>:1:479
+button screen pos: null
+elementFromPoint: DIV:auto > DIV#webgl:auto > DIV#app:auto > BODY:auto
+touch events: {"pd":0,"pts":["win:DIV. id:"]}
+state: ?
+netFails: []
+CON[log]: ≡ƒîÄ≡ƒîì≡ƒîÅ by https://abeto.co
+NET: none
+saved capture\after-begin5-orig.png

@@ -1,0 +1,121 @@
+enabled: true
+listeners: ok
+button screen pos: {"rect":[0,0,1422,804],"ndc":[6.063915339857867e-16,-0.7242640687119288],"sx":711.0000000000005,"sy":693.1541556221954}
+touch events: {"start":1,"click":1,"pd":1,"pu":1,"pts":["win:DIV. id:"]}
+state: intro
+netFails: []
+CON[debug]: [vite] connecting...
+CON[debug]: [vite] connected.
+CON[log]: ≡ƒîÄ≡ƒîì≡ƒîÅ by https://abeto.co
+CON[log]: GEOLOAD planets/present/hitmesh_2.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/hitmesh_3.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/hitmesh_0.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/hitmesh_1.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/hitmesh_4.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/base.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/base.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/hair2.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/hair2.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top2.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top2.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/bottom6.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/bottom6.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/shoes2.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/shoes2.drc BufferGeometry
+CON[log]: Geometry loader Error: buffer "avatar/avatar-bones.drc" could not be decoded.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:377:17
+CON[log]: GEOLOAD avatar/avatar-bones.drc BoxGeometry
+CON[log]: Geometry loader Error: buffer "avatar/avatar-idle.drc" could not be decoded.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:377:17
+CON[log]: GEOLOAD avatar/avatar-idle.drc BoxGeometry
+CON[log]: Geometry loader Error: buffer "avatar/avatar-run.drc" could not be decoded.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:377:17
+CON[log]: GEOLOAD avatar/avatar-run.drc BoxGeometry
+CON[log]: Geometry loader Error: buffer "avatar/avatar-sprint.drc" could not be decoded.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:377:17
+CON[log]: GEOLOAD avatar/avatar-sprint.drc BoxGeometry
+CON[log]: Geometry loader Error: buffer "avatar/avatar-air.drc" could not be decoded.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:377:17
+CON[log]: GEOLOAD avatar/avatar-air.drc BoxGeometry
+CON[log]: Geometry loader Error: buffer "avatar/avatar-afk1.drc" could not be decoded.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:377:17
+CON[log]: GEOLOAD avatar/avatar-afk1.drc BoxGeometry
+CON[log]: Geometry loader Error: buffer "avatar/avatar-afk2.drc" could not be decoded.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:377:17
+CON[log]: GEOLOAD avatar/avatar-afk2.drc BoxGeometry
+CON[log]: Geometry loader Error: buffer "avatar/avatar-afk3.drc" could not be decoded.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:377:17
+CON[log]: GEOLOAD avatar/avatar-afk3.drc BoxGeometry
+CON[log]: LOADMODES {"m":["avatar/accessories/base","avatar/accessories/hair2","avatar/accessories/top2","avatar/accessories/bottom6","avatar/accessories/shoes2"],"b":"avatar/avatar-bones","r":"false"}
+CON[log]: GEOLOAD avatar/accessories/hair1.drc BufferGeometry
+EXC: Error: Initial character geometry could not be loaded/created.
+    at zi._initBatchedMeshes (http://127.0.0.1:5173/src/lib/chunks/app-world.js:9896:13)
+CON[log]: GEOLOAD avatar/accessories/hair3.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/hair4.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/hair5.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/hair6.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top1.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/hair7.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top3.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top4.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top5.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top6.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top7.drc BufferGeometry
+CON[warning]: Texture load: Error: fetch for "controls/circles.avif" responded with 404: Not Found.
+    at http://127.0.0.1:5173/src/lib/chunks/vendor-ktx2-gltf.js:2066:13 controls/circles.avif
+CON[log]: GEOLOAD avatar/accessories/top8.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/top9.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/bottom1.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/bottom2.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/bottom3.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/bottom4.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/bottom5.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/bottom7.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/shoes1.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/shoes3.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/shoes4.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/shoes5.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/shoes6.drc BufferGeometry
+CON[log]: GEOLOAD avatar/accessories/shoes7.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_0.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_1.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_2.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_3.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_4.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_5.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_6.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_7.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_8.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full_9.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_0.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_1.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_2.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_3.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_4.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_5.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_6.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_7.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_8.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-1_9.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_0.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_1.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_2.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_3.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_4.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_5.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_6.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_7.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_8.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-2_9.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_0.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_1.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_2.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_3.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_4.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_5.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_6.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_7.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_8.drc BufferGeometry
+CON[log]: GEOLOAD planets/present/full-lod-3_9.drc BufferGeometry
+NET: 404 http://127.0.0.1:5173/cdn-cgi/rum?
+saved capture-clone\present2.png

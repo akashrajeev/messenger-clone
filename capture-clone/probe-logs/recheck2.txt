@@ -1,0 +1,12 @@
+enabled: true
+listeners: ok
+button screen pos: {"rect":[0,0,1422,804],"ndc":[5.125176623586908e-17,-0.7242640687119287],"sx":711,"sy":693.1541556221954}
+elementFromPoint: DIV:auto > DIV#webgl:auto > DIV#app:auto > BODY:auto
+touch events: {"start":1,"click":1,"pd":1,"pu":1,"pts":["win:DIV. id:"]}
+state: intro
+netFails: []
+CON[debug]: [vite] connecting...
+CON[debug]: [vite] connected.
+CON[log]: ≡ƒîÄ≡ƒîì≡ƒîÅ by https://abeto.co
+NET: 404 http://127.0.0.1:5173/cdn-cgi/rum?
+saved capture-clone\recheck2.png

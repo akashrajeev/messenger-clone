@@ -1,0 +1,11 @@
+clicking at 703 703
+clicked 703 703 state: intro
+clicking at 1037 652
+clicked 1037 652 state: intro
+clicking at 1037 652
+clicked 1037 652 state: intro
+final state: intro
+CON[debug]: [vite] connecting...
+CON[debug]: [vite] connected.
+CON[log]: ≡ƒîÄ≡ƒîì≡ƒîÅ by https://abeto.co
+saved capture-clone\dialog-advance3.png

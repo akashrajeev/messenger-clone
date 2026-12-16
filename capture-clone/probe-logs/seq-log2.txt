@@ -1,0 +1,12 @@
+clicking at 711 693 attempt 0
+after click 711 693 state: present
+clicking at 1037 652 attempt 0
+after click 1037 652 state: present
+clicking at 1037 652 attempt 0
+after click 1037 652 state: present
+final state: present
+CON[debug]: [vite] connecting...
+CON[debug]: [vite] connected.
+CON[log]: ≡ƒîÄ≡ƒîì≡ƒîÅ by https://abeto.co
+CON[warning]: THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
+saved capture-clone\dialog-advance4.png

@@ -1,0 +1,3 @@
+clicking at 711 693 attempt 0
+after click 711 693 state: intro
+clicking at 1055 737 attempt 0

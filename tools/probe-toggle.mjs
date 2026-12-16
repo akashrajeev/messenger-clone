@@ -1,0 +1,35 @@
+// toggle rendering features at runtime and measure fps
+import { spawn } from 'node:child_process';
+const CHROME = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+const URL = process.argv[2] || 'http://127.0.0.1:5173/';
+const PORT = 9400;
+const c = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${PORT}`, '--remote-allow-origins=*', '--no-first-run', '--window-size=1440,900', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', 'about:blank'], { stdio: 'ignore' });
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let wsUrl;
+for (let i = 0; i < 30 && !wsUrl; i++) { try { const l = await (await fetch(`http://127.0.0.1:${PORT}/json/list`)).json(); wsUrl = l.find((t) => t.type === 'page')?.webSocketDebuggerUrl; } catch {} if (!wsUrl) await sleep(500); }
+const ws = new WebSocket(wsUrl);
+await new Promise((r) => (ws.onopen = r));
+let id = 0; const pend = new Map();
+ws.onmessage = (ev) => { const m = JSON.parse(ev.data); if (m.id && pend.has(m.id)) { pend.get(m.id)(m.result); pend.delete(m.id); } };
+const send = (method, params = {}) => new Promise((res) => { const i = ++id; pend.set(i, res); ws.send(JSON.stringify({ id: i, method, params })); });
+const ev = async (expr) => { const r = await send('Runtime.evaluate', { expression: expr, returnByValue: true, awaitPromise: true }); return r.exceptionDetails ? 'EXC ' + (r.exceptionDetails.exception?.description || r.exceptionDetails.text) : r.result?.value; };
+const FPS = 'new Promise(res=>{let n=0;const t0=performance.now();const loop=()=>{n++;if(performance.now()-t0<2500)requestAnimationFrame(loop);else res(+(n/2.5).toFixed(1));};requestAnimationFrame(loop);})';
+await send('Runtime.enable'); await send('Page.enable');
+await send('Page.navigate', { url: URL });
+await sleep(18000);
+console.log('passes:', await ev('JSON.stringify(window.__ctrl.sceneComposers[window.__ctrl.state].passes.map(p=>({n:p.name||p.constructor.name,e:p.enabled})))'));
+console.log('uiPass:', await ev('JSON.stringify({e:window.__ctrl.uiPass.enabled})'));
+console.log('base fps:', await ev(FPS));
+console.log('--- disable all but first pass ---');
+console.log(await ev('(()=>{const comp=window.__ctrl.sceneComposers[window.__ctrl.state];comp.passes.forEach((p,i)=>{p.enabled=i===0;});return "ok";})()'));
+await sleep(1500);
+console.log('only-first fps:', await ev(FPS));
+console.log('--- disable uiPass too ---');
+console.log(await ev('(()=>{window.__ctrl.uiPass.enabled=false;return "ok";})()'));
+await sleep(1500);
+console.log('first+no-ui fps:', await ev(FPS));
+console.log('--- shadows off ---');
+console.log(await ev('(()=>{const comp=window.__ctrl.sceneComposers[window.__ctrl.state];const r=comp.renderer;const w=r.webgl||r;w.shadowMap.enabled=false;return "ok";})()'));
+await sleep(1500);
+console.log('no-shadow fps:', await ev(FPS));
+ws.close(); c.kill(); process.exit(0);
